@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { useState } from "react";
 
 const snowflakes = Array.from({ length: 48 }, (_, index) => ({
   id: index,
@@ -18,6 +19,8 @@ const stars = Array.from({ length: 24 }, (_, index) => ({
 }));
 
 export default function HolidayPage() {
+  const [showEmails, setShowEmails] = useState(false);
+
   return (
     <main className="holiday-page">
       <div className="background-glow" aria-hidden="true" />
@@ -79,6 +82,13 @@ export default function HolidayPage() {
               sizes="(max-width: 768px) 100vw, 1350px"
               className="main-poster"
             />
+            <Image
+              src="/images/santa.svg"
+              alt="Santa Claus"
+              width={320}
+              height={430}
+              className="santa-image"
+            />
           </div>
         </div>
 
@@ -92,6 +102,26 @@ export default function HolidayPage() {
           <div className="new-year">
             <span aria-hidden="true">✨</span> HAPPY NEW YEAR 2027
             <span aria-hidden="true">✨</span>
+          </div>
+          <div className="email-section">
+            <button
+              type="button"
+              className="email-toggle"
+              aria-expanded={showEmails}
+              onClick={() => setShowEmails((visible) => !visible)}
+            >
+              {showEmails ? "Hide email addresses" : "Show email addresses"}
+            </button>
+            {showEmails && (
+              <div className="email-list">
+                <a href="mailto:ammad@kortechradiator.com">
+                  ammad@kortechradiator.com
+                </a>
+                <a href="mailto:marketing@kortechradiator.com">
+                  marketing@kortechradiator.com
+                </a>
+              </div>
+            )}
           </div>
           <p className="copyright">
             © 2027 KOR TECH Auto Industries (Pvt.) Ltd. All Rights Reserved.
