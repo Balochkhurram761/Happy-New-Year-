@@ -1,0 +1,252 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background: #080d08;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.holiday-page {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  padding: 44px 20px;
+  isolation: isolate;
+  background: radial-gradient(ellipse at top, #34421d 0%, #10190d 55%, #070b08 100%);
+}
+
+.background-glow {
+  position: absolute;
+  z-index: -1;
+  top: -250px;
+  left: 50%;
+  width: 650px;
+  height: 650px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: #d4a537;
+  filter: blur(180px);
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+.holiday-content {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 1350px);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.welcome-text {
+  margin-bottom: 35px;
+  animation: fade-down 1.2s ease both;
+}
+
+.welcome-label {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: #e9c779;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 5px;
+}
+
+.welcome-text h1 {
+  color: #f9df9a;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(35px, 5vw, 65px);
+  text-shadow: 0 0 10px #d8a83c, 0 0 30px rgb(255 190 50 / 40%);
+  animation: title-glow 3s infinite alternate;
+}
+
+.welcome-text p {
+  margin-top: 15px;
+  color: #e2d6b5;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.poster-wrapper {
+  position: relative;
+  width: 100%;
+  animation: poster-reveal 1.5s ease both;
+}
+
+.poster-glow {
+  position: absolute;
+  inset: -5px;
+  border-radius: 14px;
+  background: linear-gradient(120deg, #c79a35, #fff0b0, #80601c, #e8c76b);
+  filter: blur(15px);
+  opacity: 0.45;
+  animation: border-glow 4s infinite alternate;
+}
+
+.poster-image {
+  position: relative;
+  overflow: hidden;
+  border: 2px solid #d6b15a;
+  border-radius: 10px;
+  box-shadow: 0 15px 60px rgb(0 0 0 / 50%);
+}
+
+.main-poster {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 1.2s ease;
+}
+
+.poster-image:hover .main-poster {
+  transform: scale(1.015);
+}
+
+.snow-container {
+  position: fixed;
+  z-index: 5;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.snowflake {
+  position: absolute;
+  top: -30px;
+  color: #fff;
+  opacity: 0.8;
+  text-shadow: 0 0 8px #fff;
+  animation-name: snowfall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes snowfall {
+  0% { transform: translate3d(0, -20px, 0) rotate(0deg); opacity: 0; }
+  10% { opacity: 0.9; }
+  50% { transform: translate3d(45px, 50vh, 0) rotate(180deg); }
+  100% { transform: translate3d(-30px, 110vh, 0) rotate(360deg); opacity: 0.1; }
+}
+
+.stars-container {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  pointer-events: none;
+}
+
+.gold-star {
+  position: absolute;
+  color: #f8d77e;
+  font-size: 20px;
+  text-shadow: 0 0 12px gold;
+  animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+  from { opacity: 0.2; transform: scale(0.6); }
+  to { opacity: 1; transform: scale(1.5); }
+}
+
+.holiday-footer {
+  margin-top: 45px;
+  animation: fade-up 1.5s ease both;
+}
+
+.footer-line {
+  width: 130px;
+  height: 2px;
+  margin: 0 auto 25px;
+  background: linear-gradient(90deg, transparent, #e6c36e, transparent);
+}
+
+.holiday-footer h2 {
+  color: #f4d58a;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(18px, 3vw, 27px);
+}
+
+.holiday-footer > p {
+  margin-top: 15px;
+  color: #d7d1bd;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.new-year {
+  margin-top: 25px;
+  color: #eac66e;
+  font-size: clamp(17px, 3vw, 25px);
+  font-weight: 700;
+  letter-spacing: 3px;
+  animation: title-glow 2s infinite alternate;
+}
+
+.new-year span {
+  margin: 0 10px;
+}
+
+.holiday-footer .copyright {
+  margin-top: 35px;
+  color: #8d947d;
+  font-size: 11px;
+}
+
+@keyframes fade-down {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes poster-reveal {
+  from { opacity: 0; transform: scale(0.94); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes title-glow {
+  from { text-shadow: 0 0 8px rgb(218 170 65 / 40%); }
+  to { text-shadow: 0 0 15px #e8c66c, 0 0 35px rgb(218 170 65 / 60%); }
+}
+
+@keyframes border-glow {
+  from { opacity: 0.25; }
+  to { opacity: 0.7; }
+}
+
+@media (max-width: 768px) {
+  .holiday-page { padding: 30px 12px; }
+  .welcome-label { font-size: 9px; letter-spacing: 2px; }
+  .welcome-text { margin-bottom: 25px; }
+  .welcome-text p { font-size: 13px; }
+  .holiday-footer { margin-top: 30px; }
+  .new-year { letter-spacing: 1px; }
+}
+
+@media (max-width: 480px) {
+  .holiday-page { padding: 25px 8px; }
+  .holiday-footer > p { font-size: 12px; }
+  .new-year span { margin: 0 3px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
