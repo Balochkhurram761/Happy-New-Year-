@@ -97,26 +97,7 @@ export default function HolidayPage() {
             <span aria-hidden="true">✨</span> HAPPY NEW YEAR 2027
             <span aria-hidden="true">✨</span>
           </div>
-          <div className="email-section">
-            <button
-              type="button"
-              className="email-toggle"
-              aria-expanded={showEmails}
-              onClick={() => setShowEmails((visible) => !visible)}
-            >
-              {showEmails ? "Hide email addresses" : "Show email addresses"}
-            </button>
-            {showEmails && (
-              <div className="email-list">
-                <a href="mailto:ammad@kortechradiator.com">
-                  ammad@kortechradiator.com
-                </a>
-                <a href="mailto:marketing@kortechradiator.com">
-                  marketing@kortechradiator.com
-                </a>
-              </div>
-            )}
-          </div>
+      
           <p className="copyright">
             © 2027 KOR TECH Auto Industries (Pvt.) Ltd. All Rights Reserved.
           </p>
