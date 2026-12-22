@@ -74,7 +74,7 @@ export default function HolidayPage() {
           <div className="poster-glow" aria-hidden="true" />
           <div className="poster-image">
             <Image
-              src="/images/happy-new-year.webp"
+              src="/images/happy_new_year.jpeg"
               alt="KOR TECH Auto Industries Christmas and New Year greeting"
               width={1376}
               height={768}
@@ -82,13 +82,7 @@ export default function HolidayPage() {
               sizes="(max-width: 768px) 100vw, 1350px"
               className="main-poster"
             />
-            <Image
-              src="/images/santa.svg"
-              alt="Santa Claus"
-              width={320}
-              height={430}
-              className="santa-image"
-            />
+          
           </div>
         </div>
 
