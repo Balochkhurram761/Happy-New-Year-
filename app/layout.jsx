@@ -3,7 +3,7 @@ import "./globals.css";
 export const metadata = {
   title: "Happy Holidays | KOR TECH Auto Industries",
   description:
-    "Season's greetings from KOR TECH Auto Industries (Pvt.) Ltd. Wishing you a joyful Christmas and a prosperous New Year.",
+    "Season's greetings to our valued customers and partners from KOR TECH Auto Industries (Pvt.) Ltd.",
 };
 
 export default function RootLayout({ children }) {

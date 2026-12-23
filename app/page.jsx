@@ -63,7 +63,7 @@ export default function HolidayPage() {
           <span className="welcome-label">
             KOR TECH AUTO INDUSTRIES (PVT.) LTD.
           </span>
-          <h1>Season&apos;s Greetings</h1>
+          <h1>Merry Christmas & Happy New Year!</h1>
           <p>
             Celebrating the joy of Christmas and welcoming a prosperous New
             Year together.
