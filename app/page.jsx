@@ -74,7 +74,7 @@ export default function HolidayPage() {
           <div className="poster-glow" aria-hidden="true" />
           <div className="poster-image">
             <Image
-              src="/images/happy_new_year3.jpeg"
+              src="/images/happy-new-year.jpeg"
               alt="KOR TECH Auto Industries Christmas and New Year greeting"
               width={1376}
               height={768}
